@@ -209,7 +209,7 @@
       <p class="lead">4th-year <strong>Computer Engineering</strong> student at İstanbul Kültür University. I turn ideas into working products, from <strong>Flutter</strong> mobile apps to <strong>AI-powered</strong> systems and backend services.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">View projects →</a>
-        <a class="btn" id="cv-btn" href="cv.pdf" download aria-disabled="true">↓ Download CV</a>
+        <a class="btn" id="cv-btn" href="Meryem_Esma_Eroz_CV.pdf" download aria-disabled="true">↓ Download CV</a>
         <a class="btn" href="https://github.com/eesmaeroz" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/esma-er%C3%B6z-481a47296" target="_blank" rel="noopener">LinkedIn</a>
       </div>
@@ -390,8 +390,8 @@
 </footer>
 
 <script>
-  // Enable the CV button only if cv.pdf exists in the repository
-  fetch('cv.pdf', { method: 'HEAD' }).then(function (r) {
+  // Enable the CV button only if the CV file exists in the repository
+  fetch('Meryem_Esma_Eroz_CV.pdf', { method: 'HEAD' }).then(function (r) {
     if (r.ok) document.getElementById('cv-btn').removeAttribute('aria-disabled');
   }).catch(function () {});
 </script>
